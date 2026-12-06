@@ -4,3 +4,4 @@ description: 3D Artist Portfolio
 
 plugins:
   - jekyll-remote-theme
+  - jekyll-paginate
